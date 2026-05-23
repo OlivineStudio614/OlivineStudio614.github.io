@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olivine Studio 614 — Columbus Web &amp; App Development</title>
+  <meta name="description" content="Columbus-based web development, mobile app, and design studio. We build digital products that work.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">OLIVINE STUDIO 614</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="container">
+      <p class="hero-location">Columbus, Ohio &nbsp;·&nbsp; Est. 2026</p>
+      <h1 class="hero-headline">
+        We Build Digital<br>
+        Products <span class="accent">That Work.</span>
+      </h1>
+      <p class="hero-sub">
+        Web development, mobile apps, and design<br>
+        for businesses that want to grow.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Get a Quote</a>
+        <a href="#work" class="btn-ghost">↓ See our work</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <p class="section-label">What We Do</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">◈</div>
+          <h3 class="service-title">Web Development</h3>
+          <p class="service-desc">Landing pages, web apps, e-commerce, and CMS-powered sites built to perform.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">◈</div>
+          <h3 class="service-title">Mobile Apps</h3>
+          <p class="service-desc">iOS and Android apps built to scale — from concept to App Store.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">◈</div>
+          <h3 class="service-title">UI/UX & Design</h3>
+          <p class="service-desc">Wireframes, branding, and visual design that makes products easier to use.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="container">
+      <p class="section-label">Our Work</p>
+      <div class="work-grid">
+        <div class="work-card">
+          <div class="work-card-inner">
+            <p class="work-coming">Coming Soon</p>
+            <p class="work-tag">Web Development</p>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-inner">
+            <p class="work-coming">Coming Soon</p>
+            <p class="work-tag">Mobile App</p>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-inner">
+            <p class="work-coming">Coming Soon</p>
+            <p class="work-tag">UI/UX Design</p>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-inner">
+            <p class="work-coming">Coming Soon</p>
+            <p class="work-tag">Branding</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container">
+      <p class="section-label">About</p>
+      <div class="about-inner">
+        <h2 class="about-headline">Built in Columbus.<br>Built to last.</h2>
+        <div class="about-body">
+          <p>Olivine Studio 614 is a Columbus-based development studio that helps businesses build digital products. We're small on purpose — every project gets our full attention from kickoff to launch.</p>
+          <p>We work with startups, small businesses, and entrepreneurs who need a technical partner, not just a vendor.</p>
+          <a href="#contact" class="btn-primary" style="margin-top: 28px; display: inline-block;">Work With Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="section-label">Start a Project</p>
+      <h2 class="contact-headline">Let's work together.</h2>
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your name" required class="form-input">
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your email" required class="form-input">
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Tell us about your project" required rows="5" class="form-input"></textarea>
+        </div>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+      <div class="form-success" id="form-success">
+        <p>✓ &nbsp;Message sent. We'll be in touch shortly.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Olivine Studio 614 Development LLC</span>
+      <span>Columbus, Ohio</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
