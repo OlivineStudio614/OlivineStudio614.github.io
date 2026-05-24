@@ -393,6 +393,7 @@ a {
 /* === MOBILE === */
 @media (max-width: 768px) {
 
+  /* Nav: show hamburger, hide links by default */
   .nav-hamburger {
     display: flex;
   }
@@ -429,6 +430,7 @@ a {
     text-align: center;
   }
 
+  /* Hamburger open state animation */
   .nav-hamburger.open span:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
   }
@@ -439,8 +441,14 @@ a {
     transform: translateY(-7px) rotate(-45deg);
   }
 
+  /* Sections */
   .hero {
     padding: 80px 0 60px;
+  }
+
+  .hero-headline {
+    font-size: clamp(26px, 7.5vw, 48px);
+    letter-spacing: -1px;
   }
 
   .hero-actions {
