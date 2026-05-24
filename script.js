@@ -36,6 +36,62 @@
 
   sections.forEach(section => observer.observe(section));
 
+  // === Hero headline text scramble ===
+  (function () {
+    const headline = document.querySelector('.hero-headline');
+    if (!headline) return;
+
+    const CHARS = '!@#$%&0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    const STAGGER = 38;
+    const charSpans = [];
+
+    function wrapTextNode(textNode) {
+      const frag = document.createDocumentFragment();
+      for (const ch of textNode.textContent) {
+        const span = document.createElement('span');
+        span.textContent = ch;
+        if (ch.trim()) {
+          span.dataset.ch = ch;
+          charSpans.push(span);
+        }
+        frag.appendChild(span);
+      }
+      textNode.parentNode.replaceChild(frag, textNode);
+    }
+
+    Array.from(headline.childNodes).forEach(node => {
+      if (node.nodeType === Node.TEXT_NODE) {
+        wrapTextNode(node);
+      } else if (node.nodeType === Node.ELEMENT_NODE && node.tagName !== 'BR') {
+        Array.from(node.childNodes).forEach(child => {
+          if (child.nodeType === Node.TEXT_NODE) wrapTextNode(child);
+        });
+      }
+    });
+
+    charSpans.forEach(span => {
+      span.textContent = CHARS[Math.floor(Math.random() * CHARS.length)];
+    });
+
+    const startTime = performance.now();
+
+    function tick(now) {
+      const elapsed = now - startTime;
+      charSpans.forEach((span, i) => {
+        if (elapsed < i * STAGGER) {
+          span.textContent = CHARS[Math.floor(Math.random() * CHARS.length)];
+        } else {
+          span.textContent = span.dataset.ch;
+        }
+      });
+      if (elapsed < (charSpans.length - 1) * STAGGER) {
+        requestAnimationFrame(tick);
+      }
+    }
+
+    requestAnimationFrame(tick);
+  }());
+
   // === Contact form — Formspree AJAX submit ===
   const form = document.getElementById('contact-form');
   const successMsg = document.getElementById('form-success');
