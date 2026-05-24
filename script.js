@@ -42,7 +42,8 @@
     if (!headline) return;
 
     const CHARS = '!@#$%&0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-    const STAGGER = 38;
+    const STAGGER = 55;
+    const INITIAL_DELAY = 400;
     const charSpans = [];
 
     function wrapTextNode(textNode) {
@@ -78,13 +79,13 @@
     function tick(now) {
       const elapsed = now - startTime;
       charSpans.forEach((span, i) => {
-        if (elapsed < i * STAGGER) {
+        if (elapsed < INITIAL_DELAY + i * STAGGER) {
           span.textContent = CHARS[Math.floor(Math.random() * CHARS.length)];
         } else {
           span.textContent = span.dataset.ch;
         }
       });
-      if (elapsed < (charSpans.length - 1) * STAGGER) {
+      if (elapsed < INITIAL_DELAY + (charSpans.length - 1) * STAGGER) {
         requestAnimationFrame(tick);
       }
     }
