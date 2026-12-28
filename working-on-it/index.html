@@ -71,8 +71,8 @@ canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;displa
 </div>
 <script>
 {
-// Paste these two values from your Firebase web app config. Empty = scores stay on this phone.
-const FIREBASE={projectId:'',apiKey:''};
+// Public Firebase web config; access is controlled by firestore.rules. Empty = scores stay on this phone.
+const FIREBASE={projectId:'working-on-it-67af4',apiKey:'AIzaSyAfMoO-rkdXAOWbf7AiMOJf_F4Nbr3t5vg'};
 
 const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),R=Math.random,PI=Math.PI,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
 const INK='#35142f',CREAM='#fff4e0';
